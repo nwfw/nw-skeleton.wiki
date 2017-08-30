@@ -2,6 +2,8 @@
 
 ## Using nw-app-example as starting point ##
 
+> You can download archive with all the changes from this page applied to nw-app-example [here](https://gist.github.com/jazziebgd/8b07f06bc6ef9057a590fbdcd002f905/raw/my-app.zip "my-app example") - just run `npm install` and `nwjs .` or `nw.exe .` depending on your platform.
+
 You can use example app from [nw-app-example](https://github.com/nwfw/nw-app-example) repository as your starting point. In order to clean example app code and get clean slate for your app, you should do the following:
 
 * Clone [nw-app-example](https://github.com/nwfw/nw-app-example) repository.
@@ -169,4 +171,6 @@ In addition to `appConfig.componentMapping` configuration variable, you can also
 
 Here, we set `appState.appData.myMainData` variable that component (or the app itself) can use, as well as override `config.appInfo.name` variable. Although it is possible to override all data from `componentState.js` file, it is not recommended, since multiple components can make a mess of the `appState.config` object and some of config variables can end up saved in localStorage and persist, creating problems further in the development.
 
-So, that's it! You can create more components, map them as you wish and develop your app easily.
+So, that's it! You can create more components, map them as you wish and develop your app easily. 
+
+> You can download archive with all the changes from this page applied to nw-app-example [here](https://gist.github.com/jazziebgd/8b07f06bc6ef9057a590fbdcd002f905/raw/my-app.zip "my-app example") - just run `npm install` and `nwjs .` or `nw.exe .` depending on your platform.
