@@ -1,1 +1,1 @@
-nw-skeleton wiki
+<div align="center">nw-skeleton wiki</div>
