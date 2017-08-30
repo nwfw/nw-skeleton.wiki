@@ -1,6 +1,4 @@
-# Creating your app #
-
-## Using nw-app-example as starting point ##
+# Using nw-app-example as starting point #
 
 > You can download archive with all the changes from this page applied to nw-app-example [here](https://gist.github.com/jazziebgd/8b07f06bc6ef9057a590fbdcd002f905/raw/my-app.zip "my-app example") - just run `npm install` and `nwjs .` or `nw.exe .` depending on your platform.
 
@@ -19,9 +17,9 @@ You can use example app from [nw-app-example](https://github.com/nwfw/nw-app-exa
 
 Voilà - you have empty application with default `app-main` view copied to your local app. You can start it by executing `nwjs .` (Mac/Linux) or `nw.exe .` (Windows).
 
-### Setting up components and component relations ###
+## Setting up components and component relations ##
 
-#### Component directories ####
+### Component directories ###
 
 Components are loaded automatically upon system start. Locations from which components are loaded are configured via `appConfig.componentDirectories` variable. It has three sub-values for three component types (more info on that [here](https://github.com/nwfw/nw-app-example#components "nw-skeleton components"):
 
@@ -37,7 +35,7 @@ These values should already be present in `config.js` file. Please note that the
 
 Order for component directories is derived from array members themselves, so if you need to override app / system components with components from your directory, add that directory to the end of the corresponding array in `config.js` file.
 
-#### Component mapping ####
+### Component mapping ###
 
 Mapping of parent-children relations is done via `appConfig.componentMapping` configuration variable. You can refer to `wrapper.componentMapping` config variable in `./node_modules/nw-skeleton/config/appWrapperConfig.js` file for details on component mapping format.
 
@@ -126,7 +124,7 @@ You should see text 'This is my-main component!' from your component in red colo
 
 The system automatically recognized .css and .html files with same name as the component and used them as stylesheet and template respectively.
 
-#### Component configuration ####
+### Component configuration ###
 
 Each component from `componentMapping` config variable needs only `name` property which is required. Beside it, there can be other properties that configure that component:
 
